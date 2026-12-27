@@ -55,7 +55,7 @@ jupyter notebook loan_eligibility.ipynb
 ```
 
 ## Screenshots
-![Approval rates](screenshots/1_approval_rates.png)
-![Model evaluation](screenshots/2_model_evaluation.png)
-![Coefficients](screenshots/3_coefficients.png)
-![Decision tree](screenshots/4_decision_tree.png)
+![Approval rates](1_approval_rates.png)
+![Model evaluation](2_model_evaluation.png)
+![Coefficients](3_coefficients.png)
+![Decision tree](4_decision_tree.png)
